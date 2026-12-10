@@ -1,6 +1,6 @@
 [package]
 name = "mcpg-plugin-identity-wimse"
-version = "0.1.0-alpha.2"
+version = "0.1.0-alpha.3"
 license = "Apache-2.0"
 edition = "2024"
 description = "IETF WIMSE workload identity_provider plugin for MCPG (dev.mcpg.identity.wimse) — verifies a Workload Identity Token and its Workload Proof Token against per-trust-domain keys; no network."
