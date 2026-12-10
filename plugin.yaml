@@ -1,0 +1,16 @@
+schema: mcpg.dev/plugin/v1
+id: dev.mcpg.identity.wimse
+name: WIMSE Workload Identity Resolver
+license: Apache-2.0
+description: |
+  Resolves a calling workload from IETF WIMSE credentials: a Workload
+  Identity Token in the Workload-Identity-Token header, signed by a
+  configured trust domain, and a Workload Proof Token in
+  `Authorization: WPT`, signed by the key the identity token binds. Checks
+  the token types, signatures, expiry, audience, the token hashes (wth, tth,
+  oth) and one-time proof ids. Trust anchors are static per trust domain;
+  no network. Fails closed on bad config.
+class: identity_provider
+runtime: native-cdylib-v1
+protocol_version: "1.0"
+required_capabilities: []
