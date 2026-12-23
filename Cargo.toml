@@ -1,6 +1,6 @@
 [package]
 name = "mcpg-plugin-identity-wimse"
-version = "0.1.0-alpha.5"
+version = "0.1.0-alpha.7"
 license = "Apache-2.0"
 edition = "2024"
 description = "IETF WIMSE workload identity_provider plugin for MCPG (dev.mcpg.identity.wimse) — verifies a Workload Identity Token and its Workload Proof Token against per-trust-domain keys; no network."
@@ -17,8 +17,8 @@ cdylib-export = []
 static-firstparty = []
 
 [dependencies]
-mcpg-plugin-protocol = { git = "https://github.com/mcpg-dev/mcpg-plugin-protocol", tag = "v0.1.0-rc.24", version = "=0.1.0-rc.24" }
-mcpg-plugin-sdk = { git = "https://github.com/mcpg-dev/mcpg-plugin-sdk", tag = "v0.1.0-rc.31", version = "=0.1.0-rc.31", features = ["static-firstparty"] }
+mcpg-plugin-protocol = { git = "https://github.com/mcpg-dev/mcpg-plugin-protocol", tag = "v0.1.0-rc.26", version = "=0.1.0-rc.26" }
+mcpg-plugin-sdk = { git = "https://github.com/mcpg-dev/mcpg-plugin-sdk", tag = "v0.1.0-rc.33", version = "=0.1.0-rc.33", features = ["static-firstparty"] }
 jsonwebtoken = { version = "11.1", default-features = false, features = ["aws_lc_rs", "use_pem"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
